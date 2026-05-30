@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Runner</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        canvas {
+            border: 3px solid #0f0;
+            image-rendering: pixelated;
+        }
+        #info {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        #stats {
+            margin-top: 12px;
+            color: #afa;
+            font-size: 16px;
+            display: grid;
+            grid-template-columns: repeat(2, auto);
+            gap: 8px 24px;
+            text-align: left;
+            max-width: 640px;
+        }
+        #stats div {
+            min-width: 180px;
+        }
+        #hint {
+            grid-column: span 2;
+            color: #8f8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌀 MAZE RUNNER</h1>
+    <canvas id="game" width="640" height="480"></canvas>
+    <div id="info">Gunakan ← ↑ → ↓ atau WASD | Temukan kunci lalu ke pintu keluar!</div>
+    <div id="stats">
+        <div>Level: <span id="level">1</span></div>
+        <div>Waktu: <span id="time">00:00</span></div>
+        <div>Langkah: <span id="steps">0</span></div>
+        <div>Best: <span id="best">-</span></div>
+        <div id="hint">Tekan N untuk level berikutnya setelah menang.</div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
